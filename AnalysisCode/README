@@ -1,4 +1,4 @@
-All code is modified from https://github.com/ZacharyMeador/clas12_simulation_rootMacro written by Raffaella De Vita.
+All code is modified from https://github.com/mariangela-bondi/clas12_simulation_rootMacro written by Raffaella De Vita.
 The original code does not account for an assymetrical background. This code examines the background of each sector of each
 region in the Drift Chamber subsystem of the CLAS12 detector.
 
